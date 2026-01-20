@@ -1,0 +1,4 @@
+credentials.txt
+*.log
+.venv/
+__pycache__/
